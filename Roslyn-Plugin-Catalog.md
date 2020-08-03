@@ -31,6 +31,15 @@ var code = @"public class MyClass
 var roslynCatalog = new RoslynPluginCatalog(script);
 ```
 
+## Options
+
+Roslyn Catalog supports multiple options. These help to finetune the desired outcome. Options can be passed to the catalog as a constructor parameter:
+
+```
+var options = new RoslynPluginCatalogOptions() { PluginName = "MyPlugin", };
+var catalog = new RoslynPluginCatalog(code, options);
+```
+
 The following options can be configured when using Roslyn Plugin Catalog:
 
 ### PluginName
