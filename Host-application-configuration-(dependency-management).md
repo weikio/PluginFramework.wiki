@@ -1,0 +1,1 @@
+Plugin Framework contains automatic dependency handling. For more specific cases, you can manually configure what dependencies are used from the host application and what are used from the plugin.
