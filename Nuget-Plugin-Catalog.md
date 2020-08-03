@@ -1,1 +1,3 @@
-Welcome to the PluginFramework wiki!
+Nuget Plugin Catalog is available as a separate Nuget-package:
+
+[![NuGet Version](https://img.shields.io/nuget/v/Weikio.PluginFramework.Catalogs.Roslyn.svg?style=flat&label=Weikio.PluginFramework)](https://www.nuget.org/packages/Weikio.PluginFramework.Catalogs.Roslyn/)
