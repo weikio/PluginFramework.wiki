@@ -92,6 +92,7 @@ compiler in this process references only the System.Private.CoreLib. AdditionalR
 
 Here's an example which shows how additional references and namespaces can be used:
 
+```
 var code = @"public class MyClass
        {
            private ExternalService _service;
@@ -117,3 +118,4 @@ var options = new RoslynPluginCatalogOptions()
 };
 
 var roslynCodeCatalog = new RoslynPluginCatalog(code, options);
+```
