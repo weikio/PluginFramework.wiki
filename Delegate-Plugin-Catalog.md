@@ -1,0 +1,1 @@
+Delegate Plugin Catalog is part of the Plugin Framework's main package.
