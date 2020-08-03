@@ -1,0 +1,1 @@
+When locating suitable plugins, they can be tagged.
