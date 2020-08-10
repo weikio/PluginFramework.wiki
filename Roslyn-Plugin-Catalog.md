@@ -1,6 +1,6 @@
 Roslyn Plugin Catalog is available as a separate Nuget-package:
 
-[![NuGet Version](https://img.shields.io/nuget/v/Weikio.PluginFramework.Catalogs.Roslyn.svg?style=flat&label=Weikio.PluginFramework)](https://www.nuget.org/packages/Weikio.PluginFramework.Catalogs.Roslyn/)
+[![NuGet Version](https://img.shields.io/nuget/v/Weikio.PluginFramework.Catalogs.Roslyn.svg?style=flat&label=Weikio.PluginFramework.Roslyn)](https://www.nuget.org/packages/Weikio.PluginFramework.Catalogs.Roslyn/)
 
 ### Sample: https://github.com/weikio/PluginFramework/tree/master/samples/WebAppWithRoslyn
 ### Tests: https://github.com/weikio/PluginFramework/tree/master/tests/unit/Weikio.PluginFramework.Catalogs.Roslyn.Tests
