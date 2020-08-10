@@ -2,8 +2,8 @@ Delegate Plugin Catalog is part of the Plugin Framework's main package:
 
 [![NuGet Version](https://img.shields.io/nuget/v/Weikio.PluginFramework.svg?style=flat&label=Weikio.PluginFramework)](https://www.nuget.org/packages/Weikio.PluginFramework/)
 
-### Sample: https://github.com/weikio/PluginFramework/tree/master/samples/WebAppWithDelegate
-### Tests: https://github.com/weikio/PluginFramework/blob/master/tests/unit/Weikio.PluginFramework.Tests/DelegateCatalogTests.cs
+#### Sample: https://github.com/weikio/PluginFramework/tree/master/samples/WebAppWithDelegate
+#### Tests: https://github.com/weikio/PluginFramework/blob/master/tests/unit/Weikio.PluginFramework.Tests/DelegateCatalogTests.cs
 
 Delegate Plugin Catalog allows you to use a System.Func or a System.Action as a plugin. Here's a simple example of creating a plugin using an Action:
 
