@@ -65,7 +65,7 @@ DelegatePluginCatalogOptions contains a list of conversion rules which can be us
 * Convert delegate parameters to constructor parameters
 * Convert delegate parameters to properties
 
-By default the generated type doesn't have any constructor parameters nor properties. Given the following example delegate example from the sample:
+By default the generated type doesn't have any constructor parameters nor properties. Given the following example delegate from the sample:
 
 ```
 var funcWithExternalService = new Func<string, ExternalService, string>((s, service) =>
